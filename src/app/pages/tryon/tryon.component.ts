@@ -6,6 +6,7 @@ import { TryOnService, TryOnJob } from '../../services/tryon.service';
 import { AuthService } from '../../services/auth.service';
 import { ImageProcessorService } from '../../services/image-processor.service';
 import { SubscriptionService } from '../../services/subscription.service';
+import { TryOnDraftService } from '../../services/tryon-draft.service';
 import { ActivatedRoute } from '@angular/router';
 import { HelpModalComponent } from '../../components/help-modal/help-modal.component';
 import { UpgradeModalComponent } from '../../components/upgrade-modal/upgrade-modal.component';
@@ -28,6 +29,7 @@ export class TryOnComponent implements OnInit {
   private router = inject(Router);
   private imageProcessor = inject(ImageProcessorService);
   private subscriptionService = inject(SubscriptionService);
+  private draftService = inject(TryOnDraftService);
   private route = inject(ActivatedRoute);
 
   userImage: File | null = null;
@@ -99,6 +101,9 @@ ngOnInit(): void {
       this.confirmUpgrade();
     } else if (params['checkout'] === 'cancel') {
       // optional: handle the cancel redirect quietly, or show a soft message
+    }
+    if (params['checkout']) {
+      void this.restoreDraft();
     }
   });
 
@@ -295,16 +300,66 @@ submit(): void {
     }
   }
 
-  selectUpgrade(tierId: string): void {
+  async selectUpgrade(tierId: string): Promise<void> {
     this.checkoutLoading.set(true);
+    // Checkout is a full-page redirect, which wipes the uploaded photos from
+    // memory. Stash them so they can be put back when the user returns.
+    await this.saveDraft();
     this.subscriptionService.checkout(tierId).subscribe({
       next: (res) => {
         window.location.href = res.checkout_url;
       },
       error: (err) => {
+        this.checkoutLoading.set(false);
+        void this.draftService.clear();
         this.error.set(err?.error?.message ?? 'Could not start checkout.');
       },
     });
+  }
+
+  private async saveDraft(): Promise<void> {
+    const accessories = this.accessories()
+      .filter(a => a.file !== null)
+      .map(a => ({ type: a.type, file: a.file as File }));
+    const hasAnything =
+      this.userImage || this.outfitImage || this.topImage || this.bottomImage ||
+      this.shoesImage || accessories.length > 0;
+    if (!hasAnything) return;
+    await this.draftService.save({
+      user: this.userImage,
+      outfit: this.outfitImage,
+      top: this.topImage,
+      bottom: this.bottomImage,
+      shoes: this.shoesImage,
+      accessories,
+    });
+  }
+
+  private async restoreDraft(): Promise<void> {
+    const draft = await this.draftService.take();
+    if (!draft) return;
+
+    if (draft.user) {
+      this.userImage = draft.user;
+      this.userImagePreview.set(URL.createObjectURL(draft.user));
+    }
+    if (draft.outfit) { this.outfitImage = draft.outfit; this.outfitImagePreview.set(URL.createObjectURL(draft.outfit)); }
+    if (draft.top)    { this.topImage = draft.top;       this.topImagePreview.set(URL.createObjectURL(draft.top)); }
+    if (draft.bottom) { this.bottomImage = draft.bottom; this.bottomImagePreview.set(URL.createObjectURL(draft.bottom)); }
+    if (draft.shoes)  { this.shoesImage = draft.shoes;   this.shoesImagePreview.set(URL.createObjectURL(draft.shoes)); }
+    if (draft.accessories.length) {
+      const base = Date.now();
+      this.accessories.set(
+        draft.accessories.map((a, i) => ({
+          id: base + i,
+          file: a.file,
+          preview: URL.createObjectURL(a.file),
+          type: a.type,
+          processing: false,
+        })),
+      );
+    }
+    this.updateExclusivity();
   }
 
   dismissUpgrade(): void {
