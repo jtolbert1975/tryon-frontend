@@ -21,6 +21,10 @@ export class SubscriptionService {
     );
   }
 
+  billingPortal(): Observable<{ portal_url: string }> {
+    return this.http.post<{ portal_url: string }>(`${this.apiUrl}/billing-portal`, {});
+  }
+
   getCurrentUser(): Observable<CurrentUser> {
     return this.http.get<CurrentUser>(`${this.apiUrl}/user`);
   }

@@ -54,6 +54,7 @@ export class TryOnComponent implements OnInit {
   generationsRemaining = signal<number | null>(null);
   quotaExceeded = signal<boolean>(false);
   checkoutLoading = signal<boolean>(false);
+  portalLoading = signal<boolean>(false);
   checkoutStatus = signal<'success' | 'processing' | null>(null);
   confirmedTier = signal<string | null>(null);
   showHelp = signal<boolean>(false);
@@ -360,6 +361,20 @@ submit(): void {
       );
     }
     this.updateExclusivity();
+  }
+
+  // Stripe's hosted billing portal: cancel, update card, see invoices
+  manageSubscription(): void {
+    this.portalLoading.set(true);
+    this.subscriptionService.billingPortal().subscribe({
+      next: (res) => {
+        window.location.href = res.portal_url;
+      },
+      error: (err) => {
+        this.portalLoading.set(false);
+        this.error.set(err?.error?.error ?? err?.error?.message ?? 'Could not open billing. Please try again.');
+      },
+    });
   }
 
   dismissUpgrade(): void {
