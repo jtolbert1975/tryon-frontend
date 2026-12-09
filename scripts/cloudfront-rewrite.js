@@ -11,7 +11,7 @@ function handler(event) {
     };
   }
 
-  var prerendered = ["/blog","/blog/shop-for-clothes-online-without-returns","/blog/how-jeans-should-fit","/blog/build-a-capsule-wardrobe","/blog/how-to-read-size-charts-and-measure-yourself","/blog/choosing-colors-that-work-together","/blog/what-to-wear-to-a-job-interview","/blog/wedding-guest-dress-codes-explained","/blog/how-to-style-accessories","/blog/versatile-shoes-that-go-with-everything","/blog/how-virtual-try-on-works","/affiliate-disclosure","/privacy","/terms"];
+  var prerendered = ["/blog","/blog/shop-for-clothes-online-without-returns","/blog/how-jeans-should-fit","/blog/build-a-capsule-wardrobe","/blog/how-to-read-size-charts-and-measure-yourself","/blog/choosing-colors-that-work-together","/blog/what-to-wear-to-a-job-interview","/blog/wedding-guest-dress-codes-explained","/blog/how-to-style-accessories","/blog/versatile-shoes-that-go-with-everything","/blog/how-virtual-try-on-works","/blog/how-to-layer-clothes-for-cold-weather","/blog/what-to-wear-to-a-holiday-party","/blog/how-to-judge-clothing-quality-before-you-buy","/blog/how-to-pack-a-carry-on-wardrobe-for-a-week","/affiliate-disclosure","/privacy","/terms"];
   var uri = request.uri;
   if (uri.length > 1 && uri.charAt(uri.length - 1) === '/') {
     uri = uri.slice(0, -1);

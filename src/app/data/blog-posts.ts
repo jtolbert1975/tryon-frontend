@@ -599,4 +599,352 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'how-to-layer-clothes-for-cold-weather',
+    title: 'How to Layer Clothes for Cold Weather Without Looking Bulky',
+    description:
+      'Good layering keeps you warm without the marshmallow effect. Learn the three-layer system, which fabrics to choose, and how each layer should fit.',
+    date: '2026-12-08',
+    readMinutes: 6,
+    sections: [
+      {
+        paragraphs: [
+          'Layering is the most flexible way to dress for cold weather. Instead of relying on one heavy coat, you build warmth from several thinner pieces that you can add or remove as the day changes. Done well, it looks polished. Done badly, it makes you look and feel stiff. The difference comes down to fabric, fit and order.',
+        ],
+      },
+      {
+        heading: 'The three-layer system',
+        paragraphs: [
+          'Most cold-weather outfits work best when you think in three layers, each with a different job.',
+        ],
+        list: [
+          'Base layer: the piece closest to your skin. Its job is comfort and moisture control, so it should be thin and fitted.',
+          'Mid layer: the insulation. This is where most of your warmth comes from, so it is the layer to adjust first.',
+          'Outer layer: the shell or coat. Its job is to block wind, rain or snow, and it should be roomy enough to fit over everything else.',
+        ],
+      },
+      {
+        heading: 'Start with the base layer',
+        paragraphs: [
+          'A good base layer is a plain, close-fitting top such as a thin knit, a long-sleeved tee or a merino undershirt. Because it sits against your skin, it should feel comfortable and not itch or bunch. Keep it slim: a bulky base layer takes up room that your other layers need.',
+          'If you are going to be active or spend time outdoors, avoid cotton as the first layer. Cotton holds moisture, and a damp shirt makes you feel colder. Wool and synthetic blends move moisture away from the skin and dry faster. For a regular day at the office or running errands, a soft cotton tee is perfectly fine.',
+        ],
+      },
+      {
+        heading: 'Choose the right mid layer',
+        paragraphs: [
+          'The mid layer traps warm air. Sweaters, cardigans, fleece pullovers and lightweight quilted vests all work. The most useful ones are those you can take off without ruining the outfit underneath, which is why a cardigan or a zip-up often beats a pullover when you move between cold streets and warm rooms.',
+          'Texture matters here. A chunky knit adds visual interest, but several thick pieces stacked together create bulk. If your mid layer is thick, keep the base layer thin and the shirt collar simple. If your mid layer is thin, you can afford a heavier coat.',
+        ],
+      },
+      {
+        heading: 'Let the outer layer do its job',
+        paragraphs: [
+          'Your coat should fit comfortably over your other layers, not stretch across them. When you try on a coat, wear the thickest sweater you plan to put under it. You should be able to raise your arms and cross them in front of you without the fabric pulling tight across your back.',
+          'Length is a style decision as well as a practical one. A coat that ends at the hip is easy to move in and works with most outfits. A longer coat adds warmth for the upper legs and gives a clean, streamlined line, but check that it does not overwhelm a shorter frame.',
+        ],
+      },
+      {
+        heading: 'Fit rules that keep layers neat',
+        paragraphs: [
+          'Layers look tidy when each one is slightly longer or looser than the layer under it, in a deliberate way. A few simple habits help:',
+        ],
+        list: [
+          'Sleeves: each layer\'s sleeve should be a little longer than the one beneath, or the cuffs should be fully hidden. Uneven sleeves that bunch at the wrist are a common cause of discomfort.',
+          'Hems: let a shirt hem peek out below a sweater by an inch or two on purpose, or tuck everything in. A hem that is almost level looks accidental.',
+          'Necklines: pair a crew neck with a collared shirt only if the collar sits flat. A V-neck over a collar is usually easier to get right.',
+          'Thickness: put thin layers close to the body and thicker ones outside, so the silhouette tapers rather than balloons.',
+        ],
+      },
+      {
+        heading: 'Fabrics worth knowing',
+        paragraphs: [
+          'Wool is warm, breathable and naturally resists odor, which makes it a reliable choice for both base and mid layers. Cashmere and lambswool are softer and lighter but need gentler care. Fleece is warm for its weight and dries quickly. Down and synthetic fill give a lot of insulation in a thin layer, which is useful under or as a coat. Denim and heavy cotton look great but provide limited insulation and are slow to dry if they get wet.',
+          'Check the care label too. A layer you can wash easily is a layer you will actually wear.',
+        ],
+      },
+      {
+        heading: 'Use color and texture to stay cohesive',
+        paragraphs: [
+          'The easiest way to keep a layered look from feeling chaotic is to limit your palette. Choose two or three colors that go together and vary the textures within them: a smooth cotton shirt, a ribbed knit, a wool coat. Tone-on-tone outfits, where every piece is a different shade of the same color family, look intentional and make bulk less noticeable.',
+          'If you want a pop of color, put it where it is most visible, such as a scarf or the shirt collar peeking out at the neckline.',
+        ],
+      },
+      {
+        heading: 'Do not forget the extremities',
+        paragraphs: [
+          'Hands, feet, ears and neck lose heat quickly. A scarf, hat and gloves are layers too, and they are the easiest to add or remove. Wool socks make a bigger difference than most people expect, but leave a little room in your boots: tight shoes restrict blood flow and make your feet colder, not warmer.',
+        ],
+      },
+      {
+        heading: 'Common mistakes',
+        list: [
+          'Wearing too many thick layers and losing mobility.',
+          'Choosing a coat that only fits over a thin shirt.',
+          'Mixing too many patterns or competing textures.',
+          'Ignoring the weather forecast and the activity: a walk to the train and an afternoon outdoors need different setups.',
+        ],
+      },
+      {
+        heading: 'Test combinations before you commit',
+        paragraphs: [
+          'Layering is easy to judge when you are wearing the pieces, and harder to picture from a product photo. A virtual try-on can help you see whether a bulky knit under a coat looks balanced, or whether a longer coat suits your proportions, before you buy. Add the coat, then add the sweater, and compare the looks side by side. Use it as a guide alongside your own measurements and the retailer\'s size chart.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'what-to-wear-to-a-holiday-party',
+    title: 'What to Wear to a Holiday Party: A Practical Guide for Every Dress Code',
+    description:
+      'Not sure what to wear to a holiday party? Here is how to read the invitation, choose fabrics and colors, and stay comfortable from the first drink to the last song.',
+    date: '2026-12-08',
+    readMinutes: 6,
+    sections: [
+      {
+        paragraphs: [
+          'Holiday parties come in every shape, from a casual get-together with coworkers to a formal dinner at a hotel ballroom. The tricky part is that the invitation rarely says exactly what to wear. This guide shows you how to read the clues, choose pieces that suit the event, and feel comfortable all evening.',
+        ],
+      },
+      {
+        heading: 'Read the invitation and the venue',
+        paragraphs: [
+          'Start with what you know. The wording of the invitation, the time of day, the location and the host all hint at the expected level of dress. A party at a home or a casual restaurant is usually more relaxed than one at a hotel or event hall. An evening event is generally dressier than an afternoon one.',
+          'If the invitation gives a dress code, follow it. If it does not, ask the host or a colleague who has been before. It is perfectly normal to ask, and it is better than guessing.',
+        ],
+      },
+      {
+        heading: 'Decoding common dress codes',
+        list: [
+          'Casual: clean jeans or relaxed trousers with a nice top, sweater or button-up. Skip anything worn out or athletic.',
+          'Smart casual or festive casual: a step up. Think dark denim or chinos with a blazer or dressy knit, or a simple dress with boots or flats.',
+          'Cocktail: a knee-length or midi dress, a jumpsuit, or a suit or blazer with tailored trousers. Fabrics and shoes should feel dressy.',
+          'Black tie or formal: a floor-length gown, or a tuxedo or dark suit with a tie. If the invitation says black tie optional, a dark suit or elegant long dress works.',
+        ],
+      },
+      {
+        heading: 'Pick colors that suit the season',
+        paragraphs: [
+          'Traditional holiday colors such as deep red, forest green, navy and burgundy are easy to wear and photograph well. Metallics add sparkle without needing sequins everywhere: a gold or silver accessory, belt or shoe can lift a simple outfit. If you prefer to avoid anything seasonal, black, charcoal and jewel tones are always appropriate.',
+          'Be careful with white or very pale outfits if the party includes a buffet or red wine. And if the event is a workplace party, a little less sparkle and a little more polish is usually the safe choice.',
+        ],
+      },
+      {
+        heading: 'Choose fabrics that move and breathe',
+        paragraphs: [
+          'Parties are crowded and often warm indoors, even in winter. Fabrics such as crepe, satin, velvet, fine knits and lightweight wool look rich without being too heavy. Velvet is a classic holiday fabric but can feel warm, so keep the rest of the outfit simple. Sequins and heavy beading are festive, but they can be scratchy and tiring, so test how they feel when you sit and raise your arms.',
+          'Wrinkles show quickly on linen and thin cotton, so these are better left for a different season or an earlier event.',
+        ],
+      },
+      {
+        heading: 'Shoes you can actually stand in',
+        paragraphs: [
+          'Plan for hours on your feet. Block heels, ankle boots, loafers and dressy flats all look polished and let you stay comfortable. If you love a high heel, bring a folded pair of flats for later. Break in new shoes before the day: nothing ruins a party like a blister in the first hour.',
+          'For slippery floors or icy walkways, check the soles. A leather sole on a wet entrance can be treacherous, and a thin rubber patch added by a cobbler can help.',
+        ],
+      },
+      {
+        heading: 'Accessories and finishing touches',
+        paragraphs: [
+          'Accessories are where holiday dressing gets fun. A statement necklace or earrings, a scarf in a rich color, a clutch, a pocket square or a festive tie can transform a basic outfit. Choose one focal point rather than several: if your earrings are bold, keep the necklace simple. If you wear a patterned tie, pick a plain shirt.',
+        ],
+      },
+      {
+        heading: 'Dress for the weather, too',
+        paragraphs: [
+          'Winter parties mean a coat, and your coat is part of your outfit. Make sure it works with what you are wearing and has a clean look when you arrive. Think about getting there and back: a dress with a light wrap may look great but feel miserable at a cold bus stop. A longer coat, warm tights or a thin base layer can keep you comfortable without changing the look.',
+        ],
+      },
+      {
+        heading: 'A few quick rules',
+        list: [
+          'Dress one notch above what you think the average guest will wear.',
+          'Avoid anything that needs constant adjusting, such as a too-short hem or a slipping strap.',
+          'Check how the outfit looks sitting down, since you will spend much of the evening seated.',
+          'Keep a small repair kit handy: safety pins, a stain pen and a lint roller.',
+          'Do not wear something for the first time on the night. Try the full outfit, with shoes, a few days ahead.',
+        ],
+      },
+      {
+        heading: 'Try the look before the night',
+        paragraphs: [
+          'A holiday outfit is easier to judge when you can see it together: the dress, the shoes and the jewelry as one look. A virtual try-on lets you compare two or three options on your own photo and see which colors and shapes suit you, so you can narrow your choices before you shop or dig through the closet. Treat it as a planning tool and always check the size chart and your own measurements before buying.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'how-to-judge-clothing-quality-before-you-buy',
+    title: 'How to Judge Clothing Quality Before You Buy',
+    description:
+      'Price alone does not tell you whether a garment will last. Learn how to check fabric, stitching, seams and construction in a store or from product photos.',
+    date: '2026-12-08',
+    readMinutes: 7,
+    sections: [
+      {
+        paragraphs: [
+          'A higher price does not always mean better quality, and a low price is not always a bargain. What matters is how the garment is made, what it is made from and how you plan to wear it. With a few quick checks, you can tell a well-made piece from one that will fall apart after a few washes, whether you are in a fitting room or browsing online.',
+        ],
+      },
+      {
+        heading: 'Start with the fabric',
+        paragraphs: [
+          'Fabric is the foundation of quality. Read the label for fiber content. Natural fibers such as wool, cotton, linen and silk generally breathe well and age gracefully. Synthetics such as polyester and nylon can be durable and wrinkle-resistant, and blends can combine the strengths of each. There is no single best fiber, but there are signs of a good fabric of any type.',
+          'Feel the weight. A fabric that feels thin and flimsy may tear or lose its shape faster. Hold it up to the light: if you can easily see through a garment that should be opaque, the weave is likely loose. Stretch a small area gently and let go. A good fabric recovers its shape, while a poor one stays baggy.',
+        ],
+      },
+      {
+        heading: 'Look at the stitching',
+        paragraphs: [
+          'Stitching is one of the quickest quality signals. Look closely at the seams. Stitches should be small, even and straight, with no loose threads or gaps. Tiny, tightly spaced stitches hold better than large, loose ones. Pull gently on a seam: if it separates or you can see the threads straining, it will not last.',
+          'Check the inside too. Seams that are finished neatly, with the raw edges enclosed or overlocked, are less likely to fray. Many cheaper garments leave edges rough and unprotected.',
+        ],
+      },
+      {
+        heading: 'Check pattern matching',
+        paragraphs: [
+          'On striped, plaid or checked garments, the pattern should line up across seams, pockets and the front placket. When the lines match at the side seams and across the chest, it usually means the maker took extra care and cut the fabric thoughtfully. Mismatched patterns are not always a sign of poor quality, but when the pattern is deliberately aligned it is a good sign.',
+        ],
+      },
+      {
+        heading: 'Test buttons, zippers and hardware',
+        paragraphs: [
+          'Little parts fail first. Buttons should be sewn on firmly, often with a thread shank, and the buttonholes should be neat with no fraying. Spare buttons sewn inside the hem or on a tag are a thoughtful touch. Zippers should glide smoothly without snagging, and a metal zipper is often sturdier than a thin plastic one. Snaps, hooks and buckles should feel solid, not tinny.',
+        ],
+      },
+      {
+        heading: 'Look at the lining and hems',
+        paragraphs: [
+          'A lining, where it is expected, helps a jacket or skirt hang better and protects the outer fabric. It should be attached cleanly and sit flat without pulling. Hems should be even and wide enough to let out if you need to alter the length, and they should be stitched, not glued. Check that the hem does not ripple, which can indicate tension problems in the stitching.',
+        ],
+      },
+      {
+        heading: 'Check how it fits and moves',
+        paragraphs: [
+          'Even well-made clothes will not last if you never wear them. Try the garment on and move around: raise your arms, sit down, bend over. Look for pulling across the back, gaping between buttons and seams that twist. A well-cut garment feels comfortable in motion and the seams stay in place.',
+          'Also consider how much room there is to alter it. Extra seam allowance means a tailor can adjust the fit later.',
+        ],
+      },
+      {
+        heading: 'Shopping online',
+        paragraphs: [
+          'You cannot touch the fabric through a screen, but you can still find clues. Read the full description for fiber content, weight (often given in grams per square meter), lining and care instructions. Zoom in on photos of seams, buttons and collars. Read reviews that mention washing and wear after a few months, not just the first impression. Check the return policy so you can inspect the garment properly when it arrives.',
+        ],
+      },
+      {
+        heading: 'Think in cost per wear',
+        paragraphs: [
+          'A simple way to judge value is to divide the price by how many times you expect to wear the item. A coat you wear a hundred times for a few years is a better value than a cheaper one that you wear a handful of times before it loses its shape. Quality matters most for items you wear often, such as coats, shoes, jeans and basics. For trend pieces you plan to wear a few times, you may reasonably spend less.',
+        ],
+      },
+      {
+        heading: 'Quick checklist',
+        list: [
+          'Does the fabric feel substantial and recover from stretching?',
+          'Are the stitches small, even and secure?',
+          'Are the seams finished neatly inside?',
+          'Do patterns line up at the seams?',
+          'Do the zipper, buttons and hardware feel solid?',
+          'Is the hem even and stitched, with some room to adjust?',
+          'Does it still look good when you move and sit?',
+          'Can you care for it the way you are willing to?',
+        ],
+      },
+      {
+        heading: 'Quality and fit work together',
+        paragraphs: [
+          'Even the best-made garment disappoints if it does not suit you. Before you invest in a pricey piece, it helps to see how the cut and color look on you. A virtual try-on gives you an idea of the silhouette and color on your own photo, which can help you decide before you buy. Pair it with your measurements and the brand\'s size chart for the best result.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'how-to-pack-a-carry-on-wardrobe-for-a-week',
+    title: 'How to Pack a Carry-On Wardrobe for a Week',
+    description:
+      'Travel light without running out of outfits. A simple method for planning a one-bag, seven-day wardrobe, from choosing a palette to packing it neatly.',
+    date: '2026-12-08',
+    readMinutes: 6,
+    sections: [
+      {
+        paragraphs: [
+          'Packing a week of clothes into a carry-on sounds hard until you try it. Then it feels freeing. A single bag means no waiting at baggage claim, no lost luggage and an easier time moving between trains, taxis and hotels. The secret is not squeezing more in. It is choosing pieces that work together so you need fewer of them.',
+        ],
+      },
+      {
+        heading: 'Plan around your trip, not your closet',
+        paragraphs: [
+          'Start with what you will actually do. List the activities, the weather and the dress level for each day: business meetings, a nice dinner, hiking, beach time or sightseeing. Check the forecast close to your departure and note whether you will need a rain layer or a warm coat. Also check your airline\'s carry-on size and weight limits, since they vary and low-cost carriers can be strict.',
+        ],
+      },
+      {
+        heading: 'Choose a tight color palette',
+        paragraphs: [
+          'A small palette is what makes a small wardrobe work. Pick one or two neutral base colors, such as navy, black, grey or tan, and one or two accent colors. When everything coordinates, every top goes with every bottom, and you can create many outfits from a handful of items. Patterns are fine in moderation, but a few solid pieces give you more combinations.',
+        ],
+      },
+      {
+        heading: 'A simple formula for seven days',
+        paragraphs: [
+          'A workable starting point for a week of mixed activities looks like this:',
+        ],
+        list: [
+          'Four to five tops: a mix of short- and long-sleeved, including one that dresses up.',
+          'Two or three bottoms: for example, one pair of trousers, one pair of jeans or shorts and one skirt or lighter option.',
+          'One dress or dressy outfit, if the trip includes a nice dinner.',
+          'Two layers: a light jacket or cardigan, plus a rain or warm layer depending on the climate.',
+          'Underwear and socks for about four to five days, with a plan to wash or rewear.',
+          'Two pairs of shoes, plus the pair you wear on the plane.',
+          'Sleepwear and one workout outfit if you plan to exercise.',
+        ],
+      },
+      {
+        heading: 'Pick fabrics that travel well',
+        paragraphs: [
+          'Fabric matters more when you are folding clothes into a small space. Look for materials that resist wrinkles, dry quickly and handle being worn more than once. Merino wool, performance knits, jersey and some synthetic blends are popular for travel. Linen looks lovely but creases easily, so decide whether you are happy with a relaxed look. Avoid anything that needs ironing, special washing or dry cleaning.',
+        ],
+      },
+      {
+        heading: 'Wear your bulkiest items on the plane',
+        paragraphs: [
+          'Your heaviest shoes, your coat and your thickest sweater take up the most room in a bag, so wear them while you travel. A jacket with big pockets can hold items such as a charger or passport. Be sure you will still be comfortable in them during a long flight, and that airport security checks will not slow you down.',
+        ],
+      },
+      {
+        heading: 'Pack neatly',
+        paragraphs: [
+          'How you pack affects how much fits and how the clothes look when you arrive. Rolling soft items such as t-shirts and knits saves space and reduces creases, while structured items like blazers do better folded. Packing cubes keep categories separate and make it easy to find things. Put heavier items, like shoes, near the wheels of the bag so it stands upright, and stuff socks and small items inside the shoes.',
+          'Leave a little room. You will probably bring something home, and a bag that is packed tight is harder to close and to find things in.',
+        ],
+      },
+      {
+        heading: 'Plan for laundry',
+        paragraphs: [
+          'You do not need seven of everything. Plan to wash a few items halfway through the trip, either in a sink with a small amount of travel detergent or at a laundromat or hotel service. Quick-drying fabrics make this easy. Many people also find that pants, jackets and sweaters can be worn several times before they need washing.',
+        ],
+      },
+      {
+        heading: 'Rehearse your outfits',
+        paragraphs: [
+          'Before you leave, lay out the whole trip and check that every piece works with at least two or three others. Build one outfit per day, and make sure you have a plan for any special event. If something does not pair with anything else, leave it at home. A photo of each planned outfit on your phone is a handy reference when you are tired and deciding what to wear in the morning.',
+        ],
+      },
+      {
+        heading: 'Common mistakes',
+        list: [
+          'Packing for every possible situation instead of the likely ones.',
+          'Bringing new shoes that you have not broken in.',
+          'Choosing too many colors, so nothing matches.',
+          'Forgetting weather changes between the start and end of the trip.',
+          'Overfilling the bag so there is no room for souvenirs.',
+        ],
+      },
+      {
+        heading: 'Test your plan',
+        paragraphs: [
+          'If you are buying a few new pieces for the trip, it helps to see how they work with what you already own. A virtual try-on lets you combine a new jacket with your usual trousers and shoes and check the color and proportions before you buy. As always, check the size chart and the return policy, especially if you are buying close to your departure date.',
+        ],
+      },
+    ],
+  },
 ];
