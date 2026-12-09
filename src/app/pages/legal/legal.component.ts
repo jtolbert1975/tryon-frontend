@@ -13,7 +13,7 @@ interface LegalPage {
   sections: BlogSection[];
 }
 
-const UPDATED = '2026-11-09';
+const UPDATED = '2026-12-09';
 
 const PAGES: Record<string, LegalPage> = {
   'affiliate-disclosure': {
