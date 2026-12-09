@@ -29,7 +29,7 @@ const PAGES: Record<string, LegalPage> = {
       },
       {
         heading: 'Questions',
-        paragraphs: [`If you have a question about this disclosure, contact us at ${SITE.contactEmail}.`],
+        paragraphs: [`If you have a question about this disclosure, contact us at ${SITE.contactEmail}, or write to ${SITE.companyName}, ${SITE.mailingAddress}.`],
       },
     ],
   },
@@ -78,7 +78,7 @@ const PAGES: Record<string, LegalPage> = {
       {
         heading: 'Your choices',
         paragraphs: [
-          `You can ask us to delete your account and your images, or unsubscribe from emails, at any time by contacting ${SITE.contactEmail}.`,
+          `You can ask us to delete your account and your images, or unsubscribe from emails, at any time by contacting ${SITE.contactEmail}, or by writing to ${SITE.companyName}, ${SITE.mailingAddress}.`,
         ],
       },
       {
@@ -132,7 +132,7 @@ const PAGES: Record<string, LegalPage> = {
       },
       {
         heading: 'Contact',
-        paragraphs: [`Questions about these terms: ${SITE.contactEmail}.`],
+        paragraphs: [`Questions about these terms: ${SITE.contactEmail}, or write to ${SITE.companyName}, ${SITE.mailingAddress}.`],
       },
     ],
   },
