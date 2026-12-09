@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
+import { SeoService } from '../../../services/seo.service';
 import { RouterLink } from '@angular/router';
 import { BLOG_POSTS } from '../../../data/blog-posts';
 import { SiteFooterComponent } from '../../../components/site-footer/site-footer.component';
@@ -16,6 +17,7 @@ export class BlogIndexComponent {
   posts = [...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date));
 
   constructor() {
+    inject(SeoService).setCanonical('/blog');
     inject(Title).setTitle('Fashion & Shopping Guides | Adattamento');
     inject(Meta).updateTag({
       name: 'description',

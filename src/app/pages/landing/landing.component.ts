@@ -2,6 +2,7 @@ import { Component, OnDestroy, OnInit, PLATFORM_ID, inject, signal } from '@angu
 import { isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Meta, Title } from '@angular/platform-browser';
+import { SeoService } from '../../services/seo.service';
 import { Router, RouterLink } from '@angular/router';
 import { Subscription, interval, switchMap, takeWhile } from 'rxjs';
 import { AuthService } from '../../services/auth.service';
@@ -30,6 +31,7 @@ export class LandingComponent implements OnInit, OnDestroy {
   latestPosts = [...BLOG_POSTS].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 
   constructor() {
+    inject(SeoService).setCanonical('/');
     inject(Title).setTitle('Adattamento: Virtual Try-On for Any Outfit');
     inject(Meta).updateTag({
       name: 'description',

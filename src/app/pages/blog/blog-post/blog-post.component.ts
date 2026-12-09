@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
+import { SeoService } from '../../../services/seo.service';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { BLOG_POSTS } from '../../../data/blog-posts';
 import { BlogPost } from '../../../models/blog-post';
@@ -27,6 +28,7 @@ export class BlogPostComponent {
     }
 
     this.related = BLOG_POSTS.filter((p) => p.slug !== slug).slice(0, 3);
+    inject(SeoService).setCanonical(`/blog/${this.post.slug}`);
     inject(Title).setTitle(`${this.post.title} | Adattamento`);
     inject(Meta).updateTag({ name: 'description', content: this.post.description });
   }

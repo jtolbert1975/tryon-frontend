@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
+import { SeoService } from '../../services/seo.service';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { BlogSection } from '../../models/blog-post';
 import { SITE } from '../../data/site.config';
@@ -164,6 +165,7 @@ export class LegalComponent {
   page: LegalPage = PAGES[inject(ActivatedRoute).snapshot.data['page']];
 
   constructor() {
+    inject(SeoService).setCanonical(inject(ActivatedRoute).snapshot.url.map((s) => '/' + s.path).join('') || '/');
     inject(Title).setTitle(`${this.page.title} | Adattamento`);
     inject(Meta).updateTag({ name: 'description', content: this.page.description });
   }

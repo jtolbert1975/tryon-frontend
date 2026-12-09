@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /tryon
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Sitemap: https://adattamento.app/sitemap.xml
