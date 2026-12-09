@@ -246,7 +246,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       'A little color knowledge makes outfits easier. Learn simple pairing rules, how to use neutrals and how to find shades that flatter you.',
     date: '2026-11-09',
-    readMinutes: 5,
+    readMinutes: 7,
     sections: [
       {
         paragraphs: [
@@ -286,6 +286,60 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        heading: 'A quick look at the color wheel',
+        paragraphs: [
+          'The color wheel arranges colors in a circle so you can see how they relate. Red, yellow and blue are the primary colors, and mixing them gives orange, green and purple. Colors on the red, orange and yellow side feel warm, and colors on the blue, green and purple side feel cool. You do not need to memorize any of this. It simply explains why some combinations feel calm, such as blue with green, and others feel energetic, such as blue with orange.',
+        ],
+      },
+      {
+        heading: 'Warm and cool undertones',
+        paragraphs: [
+          'Skin, hair and eyes tend to have either warm undertones, which lean golden or peach, or cool undertones, which lean pink or blue, and some people sit in between. A few clues can help. If gold jewelry looks better on you than silver, you may lean warm, and the opposite suggests cool. If the veins inside your wrist look greenish, that points warm, while bluish veins point cool.',
+          'Treat these as hints rather than strict rules. Many people look good in colors from both families, and the exact shade matters more than the category. A warm red and a cool red are quite different, so try a few versions of a color before you decide it does not suit you.',
+        ],
+      },
+      {
+        heading: 'Pay attention to value contrast',
+        paragraphs: [
+          'Value means how light or dark a color is, and it often affects an outfit more than the color itself. High contrast, such as a white shirt with black trousers, looks crisp and graphic. Low contrast, such as a beige sweater with tan trousers, looks soft and blended. Neither is better. High contrast tends to draw attention to the edges between pieces, while low contrast creates a longer, smoother line.',
+          'If you want to look taller or more streamlined, keep the values of your top and bottom close together. If you want to define your waist or break up a long outfit, add a contrasting belt or layer.',
+        ],
+      },
+      {
+        heading: 'Build an outfit around one color',
+        paragraphs: [
+          'When you are not sure where to begin, choose one piece you love and build outward from it. If it is a bold color, pair it with neutrals. If it is a muted color, you can add one more color from the same family. For example:',
+        ],
+        list: [
+          'A mustard sweater with navy trousers and brown shoes.',
+          'An olive jacket with a cream top, dark denim and white sneakers.',
+          'A burgundy dress with a black coat and black boots.',
+          'A light blue shirt with grey trousers and a navy blazer.',
+        ],
+      },
+      {
+        heading: 'Think about the occasion',
+        paragraphs: [
+          'Color sends signals. Navy, charcoal and deep green tend to read as serious and dependable, which is why they are common for work. Brighter colors read as friendly and energetic, so they suit social events. Black is formal and slimming but can feel heavy in summer, while white and pastels feel light and fresh. Choose with the setting in mind, but do not let rules stop you from wearing something you enjoy.',
+        ],
+      },
+      {
+        heading: 'Common color mistakes',
+        list: [
+          'Wearing too many bright colors at once, so nothing stands out.',
+          'Mixing black and navy without a clear reason, which can look like a mismatch.',
+          'Choosing colors you like on the hanger that wash you out in person.',
+          'Buying a color that goes with nothing else you own.',
+          'Ignoring the shade of your neutrals. A cool white and a warm cream can clash.',
+        ],
+      },
+      {
+        heading: 'Check your closet first',
+        paragraphs: [
+          'Before you buy anything new, take a few minutes to group your clothes by color. You will probably notice that most of what you own sits in one or two families. Use that as your guide. Buying a few pieces that bridge those colors, such as a neutral top that works with everything, will give you more outfits than adding another color you wear rarely.',
+        ],
+      },
+      {
         heading: 'Test before you buy',
         paragraphs: [
           'Online photos can shift a color. Reading the color name in the listing, checking reviews for "looks darker in person", and previewing the item on a photo of yourself can all reduce surprises.',
@@ -299,7 +353,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       'Dress to match the company, not just the job title. This guide covers business formal, business casual and creative workplaces.',
     date: '2026-11-09',
-    readMinutes: 5,
+    readMinutes: 7,
     sections: [
       {
         paragraphs: [
@@ -354,6 +408,53 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        heading: 'Match the setting and the role',
+        paragraphs: [
+          'The same job title can mean very different dress codes depending on the industry and the company. A software developer at a start-up may interview in a clean sweater and trousers, while a bank teller is likely to wear a suit. Healthcare, education, retail and the skilled trades each have their own norms. Think about who you will be meeting, whether clients see staff in person, and whether the role involves uniforms or safety gear. When in doubt, a notch above the usual look is the safer choice.',
+        ],
+      },
+      {
+        heading: 'Colors that work in an interview',
+        paragraphs: [
+          'Navy, charcoal, grey, black, white, cream and soft blue are classic choices because they look professional and do not distract. A little color is fine. A deep green or burgundy can show confidence without being loud. If you are nervous, choose colors you already know make you feel good. Avoid neon shades and very busy patterns, which can pull attention away from your answers.',
+        ],
+      },
+      {
+        heading: 'Dressing for a video interview',
+        paragraphs: [
+          'Video interviews are common, and the rules are slightly different. Wear a full outfit, not just the top half, because you may need to stand up and because dressing completely helps you feel prepared. Solid colors usually look better on camera than tight stripes or small checks, which can shimmer on screen. Avoid wearing the same color as your background, or you may seem to disappear into it.',
+          'Test your setup beforehand. Check the lighting so your face is clear, put the camera at eye level and make sure the space behind you is tidy.',
+        ],
+      },
+      {
+        heading: 'Details that finish the look',
+        paragraphs: [
+          'The small things get noticed. Shoes should be clean and in good repair. Belts should match the shoes. Nails should be neat, and hair should be tidy and out of your face. Keep jewelry simple, and avoid anything that jingles when you move. Carry a clean bag, folder or portfolio instead of a stack of loose papers, and bring a copy of your resume.',
+        ],
+      },
+      {
+        heading: 'Plan for weather and travel',
+        paragraphs: [
+          'Arriving in a wrinkled or wet outfit hurts your confidence. Check the forecast and bring an umbrella or coat that is suitable for the setting. If you travel by public transit or on foot, consider carrying your dress shoes and changing at the building. Leave extra time so you are not rushing, and pause in the restroom or lobby to check your appearance before you go in.',
+        ],
+      },
+      {
+        heading: 'If your budget is tight',
+        paragraphs: [
+          'You do not need a new outfit to make a good impression. Look through your closet first and pick the most polished items you already own. A tailor can often adjust a secondhand blazer for a modest fee, and thrift stores and clothing swaps are good sources of professional pieces. Some community organizations and career centers also lend interview clothes for free. A clean, well-fitting outfit matters far more than a high price tag.',
+        ],
+      },
+      {
+        heading: 'Common mistakes',
+        list: [
+          'Wearing something new that you have not tried sitting, walking and reaching in.',
+          'Choosing a very casual look because the office photos looked relaxed.',
+          'Over-accessorizing or using strong fragrance.',
+          'Forgetting to check the outfit for stains, lint or pet hair.',
+          'Wearing shoes that hurt, which can show on your face.',
+        ],
+      },
+      {
         heading: 'Not sure how a piece will look?',
         paragraphs: [
           'If you are shopping for a new interview outfit, a virtual try-on can show whether a blazer or shirt looks the way you hope on you before you place an order.',
@@ -367,7 +468,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       'Black tie, cocktail, semi-formal, casual: what each wedding dress code means and how to dress for it without overthinking.',
     date: '2026-11-09',
-    readMinutes: 5,
+    readMinutes: 7,
     sections: [
       {
         paragraphs: [
@@ -408,6 +509,48 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        heading: 'Reading the whole invitation',
+        paragraphs: [
+          'The dress code is only one clue. The time of the ceremony, the location and the season tell you a lot too. A four o\'clock ceremony followed by dinner suggests a polished evening look. A noon ceremony on a farm suggests lighter fabrics and sturdy shoes. If the invitation mentions a theme or color palette, treat it as a gentle guide, and avoid matching the wedding party\'s colors too closely, since those are often reserved for them.',
+        ],
+      },
+      {
+        heading: 'Colors to wear and colors to avoid',
+        paragraphs: [
+          'White, ivory and champagne are traditionally reserved for the bride, so choose something else unless the couple has asked otherwise. Many guests also avoid black at daytime weddings in some cultures, though a stylish black outfit is widely accepted at evening events today. Bold colors, jewel tones and florals work well for most seasons. Pastels suit spring and summer, while deep greens, burgundy and navy feel right in autumn and winter.',
+        ],
+      },
+      {
+        heading: 'Religious and cultural ceremonies',
+        paragraphs: [
+          'Some ceremonies have their own expectations. Certain places of worship ask guests to cover their shoulders or knees, and some expect a head covering or that you remove your shoes. Cultural traditions may also favor specific colors, and you should avoid wearing a color that has a particular meaning. If you are unsure, ask the couple or a family member. A light shawl or jacket is a handy way to adjust your outfit for the ceremony and remove it for the party.',
+        ],
+      },
+      {
+        heading: 'Plan for the weather and the ground',
+        paragraphs: [
+          'Check the forecast a few days ahead and have a backup plan. A warm wrap or jacket helps for an evening outdoors, and a small umbrella can save an outfit. Think about the surface, too. Stilettos sink into grass, wedges work on decks and slip-resistant soles help on wet stone. If the dance floor will be hard, bring a pair of flat shoes to change into later.',
+        ],
+      },
+      {
+        heading: 'Comfort for a long day',
+        paragraphs: [
+          'Weddings can last many hours, with a ceremony, photos, dinner and dancing. Choose clothes you can sit in, eat in and move in. Fabrics that wrinkle badly may look rumpled by the reception, and tight waistbands can be uncomfortable after dinner. Try on your whole outfit, including shoes, and sit and dance in it at home.',
+        ],
+      },
+      {
+        heading: 'If you are in the wedding party',
+        paragraphs: [
+          'Follow the couple\'s instructions exactly. They may specify the outfit, color, shoes or hairstyle, and may coordinate these across the group. Ask early about alterations, and give yourself time to order and to fix any sizing issues.',
+        ],
+      },
+      {
+        heading: 'Save money without looking cheap',
+        paragraphs: [
+          'You can look great without buying a new outfit for each wedding. Rent a formal dress or suit, borrow from a friend, or restyle something you own with new accessories and shoes. Having a simple tailored piece, such as a dark suit or a classic dress, lets you change the look with a different tie, scarf, wrap or jewelry. A quick visit to a tailor can improve the fit of almost anything.',
+        ],
+      },
+      {
         heading: 'Pick your outfit early',
         paragraphs: [
           'Ordering a week before the event leaves no room for the wrong size or a shipping delay. Buy a few weeks ahead so you have time for alterations or a return.',
@@ -422,7 +565,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       'Accessories finish an outfit. Learn how to choose and combine watches, scarves, belts, bags and glasses with confidence.',
     date: '2026-11-09',
-    readMinutes: 5,
+    readMinutes: 7,
     sections: [
       {
         paragraphs: [
@@ -468,6 +611,52 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
+        heading: 'Ties and pocket squares',
+        paragraphs: [
+          'A tie should match the occasion and the shirt. Solid colors and small patterns are the easiest to wear, and the knot should sit neatly at the collar. The tie\'s tip should reach about the belt buckle. A pocket square adds a bit of personality. It does not need to match the tie exactly, but it should share a color or a feel with the rest of the outfit.',
+        ],
+      },
+      {
+        heading: 'Hats',
+        paragraphs: [
+          'Hats are practical as well as stylish. A wool cap or beanie keeps you warm, a brimmed hat protects against sun, and a structured hat can finish a formal look. Choose a size that sits comfortably without pressing on your forehead, and consider the shape of your face and your hairstyle. Take the hat off indoors in formal settings, as it is considered polite.',
+        ],
+      },
+      {
+        heading: 'Earrings and necklaces',
+        paragraphs: [
+          'Jewelry works best when it relates to the neckline. A V-neck suits a pendant necklace that follows the same shape. A crew neck pairs well with a longer chain or with earrings alone. If you are wearing a busy pattern or a high collar, keep jewelry simple, and choose bold earrings only if your necklace is quiet. A good guideline is to choose one statement piece and let the others support it.',
+        ],
+      },
+      {
+        heading: 'Match your metals and leathers',
+        paragraphs: [
+          'Matching metals makes an outfit look deliberate. Wear gold with gold and silver with silver, including watch, belt buckle and jewelry. You can mix metals if you do it on purpose, for example with a piece that contains both. The same idea applies to leather. A belt and shoes in the same color family look polished, and a bag in a neighboring shade ties the look together.',
+        ],
+      },
+      {
+        heading: 'Proportion and scale',
+        paragraphs: [
+          'The size of an accessory should suit the size of the person and the outfit. A large bag can overwhelm a petite frame, and tiny earrings may disappear on a bold neckline. Think about how heavy the outfit already is. A chunky knit pairs well with a slim watch and simple earrings, while a plain shirt can handle a larger scarf or bag.',
+        ],
+      },
+      {
+        heading: 'Dress them for the season',
+        paragraphs: [
+          'Accessories change with the weather. In winter you can build outfits around scarves, hats, gloves and boots in warm textures. In summer, sunglasses, light straw hats, lightweight scarves and slim belts keep things airy. Moving a few pieces in and out as the seasons change keeps a small wardrobe feeling fresh.',
+        ],
+      },
+      {
+        heading: 'Common mistakes',
+        list: [
+          'Wearing several statement pieces at once, so none of them stands out.',
+          'Mixing metals or leather tones without a reason.',
+          'Choosing a bag that is too heavy or too small for what you carry.',
+          'Letting accessories dictate comfort. A belt that is too tight or shoes that rub will show on your face.',
+          'Buying on impulse without checking what the piece goes with.',
+        ],
+      },
+      {
         heading: 'Preview before you buy',
         paragraphs: [
           'Accessories are small, but scale and color matter. In a virtual try-on you can add items such as a watch, scarf, tie, hat, glasses or bag to your photo to see how the combination looks before you buy.',
@@ -481,7 +670,7 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       'A short list of shoe styles that cover most outfits, plus how to pick colors and materials that last and match.',
     date: '2026-11-09',
-    readMinutes: 5,
+    readMinutes: 7,
     sections: [
       {
         paragraphs: [
@@ -525,6 +714,52 @@ export const BLOG_POSTS: BlogPost[] = [
           'Leave about a thumb\'s width of space at the toe.',
           'Walk around. Your heel should not slip.',
           'Check the return policy if buying online, especially for half sizes.',
+        ],
+      },
+      {
+        heading: 'Dress shoes',
+        paragraphs: [
+          'For formal occasions and many workplaces, a pair of dress shoes is worth owning. Oxfords have a closed lacing system and look the sharpest, derbies have an open lacing system that is a bit more relaxed and comfortable, and simple leather pumps or block-heel shoes do a similar job. Black is the most formal and works with dark suits, while dark brown is a versatile alternative with navy, grey and olive.',
+        ],
+      },
+      {
+        heading: 'Know your materials',
+        paragraphs: [
+          'The material affects how a shoe looks, feels and lasts. Smooth leather is durable, polishes well and suits almost any season. Suede is soft and dressy but marks easily and needs protection from water. Canvas is light and breathable but wears out faster and is hard to clean. Rubber and synthetic soles give good grip and cushioning, while leather soles look elegant but can slip on wet surfaces.',
+        ],
+      },
+      {
+        heading: 'Match the shoe to the formality',
+        list: [
+          'Very formal: black or dark brown oxfords, or classic pumps.',
+          'Business: loafers, derbies, or low block heels in leather.',
+          'Smart casual: ankle boots, clean minimalist sneakers, leather flats.',
+          'Casual: canvas or leather sneakers, simple sandals.',
+          'Outdoor or active: shoes with real tread and support, chosen for the activity.',
+        ],
+      },
+      {
+        heading: 'Care for your shoes',
+        paragraphs: [
+          'Good care can double the life of a pair. Wipe off dirt after wearing, let shoes air out between wears and rotate pairs so each has a day to dry. Use shoe trees or stuff them with paper to keep their shape. Condition and polish leather occasionally, and protect suede with a spray. When a sole or heel wears down, a cobbler can often replace it for far less than a new pair would cost.',
+        ],
+      },
+      {
+        heading: 'Do not forget socks and hosiery',
+        paragraphs: [
+          'Socks affect both comfort and look. Wool socks keep your feet warm and dry in winter, and cotton or breathable blends suit warm weather. With loafers or low-cut sneakers, no-show socks keep the line clean. For formal outfits, match your socks to your trousers or shoes rather than to a contrasting color. Tights and stockings should suit the season and the formality of the outfit.',
+        ],
+      },
+      {
+        heading: 'Get the fit right for your feet',
+        paragraphs: [
+          'Feet differ in width, arch height and shape, and a shoe that suits a friend may hurt you. If shoes feel narrow, look for brands that offer wide sizes. If your arches ache, try insoles or shoes with more support. A little room is needed for toes to move, but the heel should stay in place. If you have ongoing foot pain, a podiatrist or a specialist shoe fitter can give advice that no article can.',
+        ],
+      },
+      {
+        heading: 'Prepare for wet weather',
+        paragraphs: [
+          'Rain and snow ruin many shoes. Waterproof boots or shoes with sealed seams and rubber soles are worth having for the worst days. You can also treat leather or suede with a protective spray and carry a spare pair of socks. If you wear dress shoes to work, keep a pair of weather-ready shoes for the trip and change when you arrive.',
         ],
       },
       {
